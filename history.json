@@ -7132,6 +7132,22 @@
         "Cybersecurity": 80,
         "Space Weather": 90
       }
+    },
+    {
+      "timestamp": "2026-12-05T20:34:21.691Z",
+      "overall": 89,
+      "categories": {
+        "Economy": 48,
+        "Supply Chains": 57,
+        "Infrastructure": 93,
+        "Conflict": 62,
+        "Energy": 51,
+        "Public Safety": 92,
+        "Weather": 93,
+        "Earthquakes": 100,
+        "Cybersecurity": 80,
+        "Space Weather": 77
+      }
     }
   ]
 }
