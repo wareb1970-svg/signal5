@@ -1,5 +1,5 @@
 {
-  "updated": "December 11, 2026 at 10:14 AM EST",
+  "updated": "December 12, 2026 at 4:39 AM EST",
   "sourceGroups": 6,
   "overall": {
     "score": 86,
@@ -46,7 +46,7 @@
     },
     {
       "name": "Infrastructure",
-      "score": 93,
+      "score": 96,
       "delta": 0,
       "summary": "Most monitored systems remain within normal operating ranges.",
       "changed": "Localized interruptions rose, while national-level reliability remained stable.",
@@ -58,14 +58,14 @@
         "Networks"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-11T15:13:35+00:00",
+      "lastObserved": "2026-12-12T09:33:36+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-11T15:13:35+00:00",
-          "detail": "Weather component: 543 active alerts; 64 severe or extreme."
+          "observed": "2026-12-12T09:33:36+00:00",
+          "detail": "Weather component: 681 active alerts; 105 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -108,7 +108,7 @@
     },
     {
       "name": "Public Safety",
-      "score": 94,
+      "score": 96,
       "delta": 0,
       "summary": "No broad national shift is currently visible.",
       "changed": "Some regional measures rose, but the national pattern remains mixed.",
@@ -120,113 +120,113 @@
         "Regional reports"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-11T15:13:35+00:00",
+      "lastObserved": "2026-12-12T09:33:36+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-11T15:13:35+00:00",
-          "detail": "Weather component: 543 active alerts; 64 severe or extreme."
+          "observed": "2026-12-12T09:33:36+00:00",
+          "detail": "Weather component: 681 active alerts; 105 severe or extreme."
         }
       ],
       "level": "Severe"
     },
     {
       "name": "Weather",
-      "score": 93,
-      "delta": -2,
+      "score": 98,
+      "delta": 5,
       "summary": "National weather pressure is calculated from active official alerts.",
-      "changed": "There are 543 active actual alerts, including 64 severe or extreme alerts.",
+      "changed": "There are 681 active actual alerts, including 105 severe or extreme alerts.",
       "matters": "Widespread or severe weather can affect travel, utilities, emergency response, and household safety.",
       "confidence": "Moderate-high — direct NWS feed; alert counts do not measure realized damage.",
       "sources": [
         "National Weather Service active alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-11T15:13:35+00:00",
+      "lastObserved": "2026-12-12T09:33:36+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-11T15:13:35+00:00",
-          "detail": "543 active actual alerts; 64 severe or extreme."
+          "observed": "2026-12-12T09:33:36+00:00",
+          "detail": "681 active actual alerts; 105 severe or extreme."
         }
       ],
       "level": "Severe"
     },
     {
       "name": "Earthquakes",
-      "score": 54,
-      "delta": 6,
+      "score": 30,
+      "delta": -24,
       "summary": "Seismic pressure reflects significant earthquakes reported during the past week.",
-      "changed": "USGS reports 3 significant earthquakes; the largest magnitude is 6.4.",
+      "changed": "USGS reports 2 significant earthquakes; the largest magnitude is 5.2.",
       "matters": "Significant earthquakes can create localized life-safety, infrastructure, and supply-chain consequences.",
       "confidence": "High — direct USGS event feed; the national score does not estimate local damage.",
       "sources": [
         "USGS significant earthquakes, past week"
       ],
       "status": "live",
-      "lastObserved": "2026-12-11T15:13:23.000Z",
+      "lastObserved": "2026-12-12T09:39:02.000Z",
       "sourceDetails": [
         {
           "id": "usgs-earthquakes",
           "name": "USGS significant earthquakes, past week",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-          "observed": "2026-12-11T15:13:23.000Z",
-          "detail": "3 significant events; maximum magnitude 6.4."
+          "observed": "2026-12-12T09:39:02.000Z",
+          "detail": "2 significant events; maximum magnitude 5.2."
         }
       ],
-      "level": "Watch"
+      "level": "Monitor"
     },
     {
       "name": "Cybersecurity",
       "score": 100,
       "delta": 0,
       "summary": "Cyber pressure reflects new vulnerabilities confirmed as exploited in the wild.",
-      "changed": "CISA added 14 known exploited vulnerabilities in seven days and 46 in 30 days.",
+      "changed": "CISA added 12 known exploited vulnerabilities in seven days and 47 in 30 days.",
       "matters": "Newly exploited vulnerabilities increase patching urgency for affected organizations, but do not mean every user is exposed.",
       "confidence": "High for catalog additions — CISA is authoritative; the score is not a measure of all cyber incidents.",
       "sources": [
         "CISA Known Exploited Vulnerabilities Catalog"
       ],
       "status": "live",
-      "lastObserved": "2026-12-10T20:48:33.5411Z",
+      "lastObserved": "2026-12-11T20:18:40.5654Z",
       "sourceDetails": [
         {
           "id": "cisa-kev",
           "name": "CISA Known Exploited Vulnerabilities Catalog",
           "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-          "observed": "2026-12-10T20:48:33.5411Z",
-          "detail": "14 additions in seven days; 46 in 30 days; 2 marked known ransomware use."
+          "observed": "2026-12-11T20:18:40.5654Z",
+          "detail": "12 additions in seven days; 47 in 30 days; 2 marked known ransomware use."
         }
       ],
       "level": "Severe"
     },
     {
       "name": "Space Weather",
-      "score": 79,
-      "delta": 0,
+      "score": 98,
+      "delta": 19,
       "summary": "Space-weather pressure uses recent NOAA SWPC alert products.",
-      "changed": "NOAA SWPC issued 9 alert products during the past seven days.",
+      "changed": "NOAA SWPC issued 12 alert products during the past seven days.",
       "matters": "Strong geomagnetic and solar activity can affect radio, navigation, satellites, and some power-grid operations.",
       "confidence": "Moderate-high — official NOAA feed; product counts are a proxy for operational severity.",
       "sources": [
         "NOAA Space Weather Prediction Center alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-11 09:48:23.803",
+      "lastObserved": "2026-12-12 05:23:33.830",
       "sourceDetails": [
         {
           "id": "noaa-swpc-alerts",
           "name": "NOAA Space Weather Prediction Center alerts",
           "url": "https://services.swpc.noaa.gov/products/alerts.json",
-          "observed": "2026-12-11 09:48:23.803",
-          "detail": "9 products issued in seven days; 9 matched alert or warning language."
+          "observed": "2026-12-12 05:23:33.830",
+          "detail": "12 products issued in seven days; 12 matched alert or warning language."
         }
       ],
-      "level": "Elevated"
+      "level": "Severe"
     }
   ],
   "changes": [
@@ -257,7 +257,7 @@
     "Missing sources reduce confidence rather than being silently replaced.",
     "Some categories use public proxy indicators because no single authoritative measure exists."
   ],
-  "generatedAt": "2026-12-11T15:14:05.316Z",
+  "generatedAt": "2026-12-12T09:39:58.454Z",
   "sourceHealth": {
     "successful": 4,
     "failed": 2,
@@ -273,51 +273,61 @@
     ]
   },
   "intelligence": {
-    "generatedAt": "2026-12-11T15:14:05.316Z",
+    "generatedAt": "2026-12-12T09:39:58.454Z",
     "method": "Structured deterministic synthesis v1",
     "direction": "Broadly stable",
     "title": "Earthquakes is the leading measurable driver",
-    "summary": "Broadly stable. 2 evidence-backed drivers account for the most meaningful movement in this refresh. The strongest measured change is earthquakes, which moved higher.",
+    "summary": "Broadly stable. 3 evidence-backed drivers account for the most meaningful movement in this refresh. The strongest measured change is earthquakes, which fell sharply.",
     "drivers": [
       {
         "category": "Earthquakes",
-        "change": 6,
-        "score": 54,
-        "weightedImpact": 6,
-        "explanation": "Earthquakes moved higher to 54/100. USGS reports 3 significant earthquakes; the largest magnitude is 6.4.",
+        "change": -24,
+        "score": 30,
+        "weightedImpact": 24,
+        "explanation": "Earthquakes fell sharply to 30/100. USGS reports 2 significant earthquakes; the largest magnitude is 5.2.",
         "sourceName": "USGS significant earthquakes, past week",
         "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-        "observed": "2026-12-11T15:13:23.000Z"
+        "observed": "2026-12-12T09:39:02.000Z"
+      },
+      {
+        "category": "Space Weather",
+        "change": 19,
+        "score": 98,
+        "weightedImpact": 17.1,
+        "explanation": "Space Weather rose sharply to 98/100. NOAA SWPC issued 12 alert products during the past seven days.",
+        "sourceName": "NOAA Space Weather Prediction Center alerts",
+        "sourceUrl": "https://services.swpc.noaa.gov/products/alerts.json",
+        "observed": "2026-12-12 05:23:33.830"
       },
       {
         "category": "Weather",
-        "change": -2,
-        "score": 93,
-        "weightedImpact": 1.8,
-        "explanation": "Weather edged lower to 93/100. There are 543 active actual alerts, including 64 severe or extreme alerts.",
+        "change": 5,
+        "score": 98,
+        "weightedImpact": 4.5,
+        "explanation": "Weather moved higher to 98/100. There are 681 active actual alerts, including 105 severe or extreme alerts.",
         "sourceName": "National Weather Service active alerts",
         "sourceUrl": "https://api.weather.gov/alerts/active",
-        "observed": "2026-12-11T15:13:35+00:00"
+        "observed": "2026-12-12T09:33:36+00:00"
       }
     ],
     "audit": {
-      "driverCount": 2,
+      "driverCount": 3,
       "activeCategoryCount": 10,
       "failedSourceGroups": 2
     }
   },
   "analytics": {
-    "sevenDayChange": -6,
-    "thirtyDayChange": 3,
+    "sevenDayChange": -5,
+    "thirtyDayChange": 2,
     "volatility": 3.4,
     "biggestMover": {
       "name": "Earthquakes",
-      "change": -46
+      "change": -70
     },
     "biggestImprovement": {
       "name": "Earthquakes",
-      "change": -46
+      "change": -70
     },
-    "observationCount": 456
+    "observationCount": 457
   }
 }
