@@ -1,8 +1,8 @@
 {
-  "updated": "December 21, 2026 at 7:41 PM EST",
+  "updated": "December 22, 2026 at 9:10 AM EST",
   "sourceGroups": 6,
   "overall": {
-    "score": 90,
+    "score": 87,
     "level": "Severe",
     "summary": "4 categories are live and 2 are partial. 2 source groups are unavailable.",
     "confidence": "Moderate"
@@ -58,14 +58,14 @@
         "Networks"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-22T00:40:40+00:00",
+      "lastObserved": "2026-12-22T14:09:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-22T00:40:40+00:00",
-          "detail": "Weather component: 873 active alerts; 168 severe or extreme."
+          "observed": "2026-12-22T14:09:40+00:00",
+          "detail": "Weather component: 822 active alerts; 191 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -120,14 +120,14 @@
         "Regional reports"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-22T00:40:40+00:00",
+      "lastObserved": "2026-12-22T14:09:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-22T00:40:40+00:00",
-          "detail": "Weather component: 873 active alerts; 168 severe or extreme."
+          "observed": "2026-12-22T14:09:40+00:00",
+          "detail": "Weather component: 822 active alerts; 191 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -137,21 +137,21 @@
       "score": 100,
       "delta": 0,
       "summary": "National weather pressure is calculated from active official alerts.",
-      "changed": "There are 873 active actual alerts, including 168 severe or extreme alerts.",
+      "changed": "There are 822 active actual alerts, including 191 severe or extreme alerts.",
       "matters": "Widespread or severe weather can affect travel, utilities, emergency response, and household safety.",
       "confidence": "Moderate-high — direct NWS feed; alert counts do not measure realized damage.",
       "sources": [
         "National Weather Service active alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-22T00:40:40+00:00",
+      "lastObserved": "2026-12-22T14:09:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-22T00:40:40+00:00",
-          "detail": "873 active actual alerts; 168 severe or extreme."
+          "observed": "2026-12-22T14:09:40+00:00",
+          "detail": "822 active actual alerts; 191 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -168,13 +168,13 @@
         "USGS significant earthquakes, past week"
       ],
       "status": "live",
-      "lastObserved": "2026-12-22T00:40:44.000Z",
+      "lastObserved": "2026-12-22T14:09:15.000Z",
       "sourceDetails": [
         {
           "id": "usgs-earthquakes",
           "name": "USGS significant earthquakes, past week",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-          "observed": "2026-12-22T00:40:44.000Z",
+          "observed": "2026-12-22T14:09:15.000Z",
           "detail": "2 significant events; maximum magnitude 7.1."
         }
       ],
@@ -206,27 +206,27 @@
     },
     {
       "name": "Space Weather",
-      "score": 82,
-      "delta": 0,
+      "score": 65,
+      "delta": -17,
       "summary": "Space-weather pressure uses recent NOAA SWPC alert products.",
-      "changed": "NOAA SWPC issued 12 alert products during the past seven days.",
+      "changed": "NOAA SWPC issued 10 alert products during the past seven days.",
       "matters": "Strong geomagnetic and solar activity can affect radio, navigation, satellites, and some power-grid operations.",
       "confidence": "Moderate-high — official NOAA feed; product counts are a proxy for operational severity.",
       "sources": [
         "NOAA Space Weather Prediction Center alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-20 23:57:14.543",
+      "lastObserved": "2026-12-22 05:38:54.130",
       "sourceDetails": [
         {
           "id": "noaa-swpc-alerts",
           "name": "NOAA Space Weather Prediction Center alerts",
           "url": "https://services.swpc.noaa.gov/products/alerts.json",
-          "observed": "2026-12-20 23:57:14.543",
-          "detail": "12 products issued in seven days; 8 matched alert or warning language."
+          "observed": "2026-12-22 05:38:54.130",
+          "detail": "10 products issued in seven days; 5 matched alert or warning language."
         }
       ],
-      "level": "Elevated"
+      "level": "Watch"
     }
   ],
   "changes": [
@@ -257,7 +257,7 @@
     "Missing sources reduce confidence rather than being silently replaced.",
     "Some categories use public proxy indicators because no single authoritative measure exists."
   ],
-  "generatedAt": "2026-12-22T00:41:22.556Z",
+  "generatedAt": "2026-12-22T14:10:07.723Z",
   "sourceHealth": {
     "successful": 4,
     "failed": 2,
@@ -273,27 +273,41 @@
     ]
   },
   "intelligence": {
-    "generatedAt": "2026-12-22T00:41:22.556Z",
+    "generatedAt": "2026-12-22T14:10:07.723Z",
     "method": "Structured deterministic synthesis v1",
     "direction": "Broadly stable",
-    "title": "No single category is driving the dashboard",
-    "summary": "Broadly stable. Current score changes are too small to support a stronger assessment.",
-    "drivers": [],
+    "title": "Space Weather is the leading measurable driver",
+    "summary": "Broadly stable. 1 evidence-backed driver account for the most meaningful movement in this refresh. The strongest measured change is space weather, which fell sharply.",
+    "drivers": [
+      {
+        "category": "Space Weather",
+        "change": -17,
+        "score": 65,
+        "weightedImpact": 15.3,
+        "explanation": "Space Weather fell sharply to 65/100. NOAA SWPC issued 10 alert products during the past seven days.",
+        "sourceName": "NOAA Space Weather Prediction Center alerts",
+        "sourceUrl": "https://services.swpc.noaa.gov/products/alerts.json",
+        "observed": "2026-12-22 05:38:54.130"
+      }
+    ],
     "audit": {
-      "driverCount": 0,
+      "driverCount": 1,
       "activeCategoryCount": 10,
       "failedSourceGroups": 2
     }
   },
   "analytics": {
-    "sevenDayChange": 4,
-    "thirtyDayChange": 3,
+    "sevenDayChange": 0,
+    "thirtyDayChange": 2,
     "volatility": 3.1,
     "biggestMover": {
-      "name": "Earthquakes",
-      "change": 19
+      "name": "Space Weather",
+      "change": -27
     },
-    "biggestImprovement": null,
-    "observationCount": 478
+    "biggestImprovement": {
+      "name": "Space Weather",
+      "change": -27
+    },
+    "observationCount": 479
   }
 }
