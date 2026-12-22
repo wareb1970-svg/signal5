@@ -1,5 +1,5 @@
 {
-  "updated": "December 21, 2026 at 10:32 AM EST",
+  "updated": "December 21, 2026 at 7:41 PM EST",
   "sourceGroups": 6,
   "overall": {
     "score": 90,
@@ -58,14 +58,14 @@
         "Networks"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-21T15:29:36+00:00",
+      "lastObserved": "2026-12-22T00:40:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-21T15:29:36+00:00",
-          "detail": "Weather component: 749 active alerts; 165 severe or extreme."
+          "observed": "2026-12-22T00:40:40+00:00",
+          "detail": "Weather component: 873 active alerts; 168 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -120,14 +120,14 @@
         "Regional reports"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-21T15:29:36+00:00",
+      "lastObserved": "2026-12-22T00:40:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-21T15:29:36+00:00",
-          "detail": "Weather component: 749 active alerts; 165 severe or extreme."
+          "observed": "2026-12-22T00:40:40+00:00",
+          "detail": "Weather component: 873 active alerts; 168 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -137,21 +137,21 @@
       "score": 100,
       "delta": 0,
       "summary": "National weather pressure is calculated from active official alerts.",
-      "changed": "There are 749 active actual alerts, including 165 severe or extreme alerts.",
+      "changed": "There are 873 active actual alerts, including 168 severe or extreme alerts.",
       "matters": "Widespread or severe weather can affect travel, utilities, emergency response, and household safety.",
       "confidence": "Moderate-high — direct NWS feed; alert counts do not measure realized damage.",
       "sources": [
         "National Weather Service active alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-21T15:29:36+00:00",
+      "lastObserved": "2026-12-22T00:40:40+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-21T15:29:36+00:00",
-          "detail": "749 active actual alerts; 165 severe or extreme."
+          "observed": "2026-12-22T00:40:40+00:00",
+          "detail": "873 active actual alerts; 168 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -168,13 +168,13 @@
         "USGS significant earthquakes, past week"
       ],
       "status": "live",
-      "lastObserved": "2026-12-21T15:32:13.000Z",
+      "lastObserved": "2026-12-22T00:40:44.000Z",
       "sourceDetails": [
         {
           "id": "usgs-earthquakes",
           "name": "USGS significant earthquakes, past week",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-          "observed": "2026-12-21T15:32:13.000Z",
+          "observed": "2026-12-22T00:40:44.000Z",
           "detail": "2 significant events; maximum magnitude 7.1."
         }
       ],
@@ -257,7 +257,7 @@
     "Missing sources reduce confidence rather than being silently replaced.",
     "Some categories use public proxy indicators because no single authoritative measure exists."
   ],
-  "generatedAt": "2026-12-21T15:32:31.766Z",
+  "generatedAt": "2026-12-22T00:41:22.556Z",
   "sourceHealth": {
     "successful": 4,
     "failed": 2,
@@ -273,7 +273,7 @@
     ]
   },
   "intelligence": {
-    "generatedAt": "2026-12-21T15:32:31.766Z",
+    "generatedAt": "2026-12-22T00:41:22.556Z",
     "method": "Structured deterministic synthesis v1",
     "direction": "Broadly stable",
     "title": "No single category is driving the dashboard",
@@ -287,13 +287,13 @@
   },
   "analytics": {
     "sevenDayChange": 4,
-    "thirtyDayChange": 4,
+    "thirtyDayChange": 3,
     "volatility": 3.1,
     "biggestMover": {
       "name": "Earthquakes",
       "change": 19
     },
     "biggestImprovement": null,
-    "observationCount": 477
+    "observationCount": 478
   }
 }
