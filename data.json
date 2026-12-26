@@ -1,9 +1,9 @@
 {
-  "updated": "December 26, 2026 at 8:14 AM EST",
+  "updated": "December 26, 2026 at 4:55 PM EST",
   "sourceGroups": 6,
   "overall": {
-    "score": 85,
-    "level": "Severe",
+    "score": 82,
+    "level": "Elevated",
     "summary": "4 categories are live and 2 are partial. 2 source groups are unavailable.",
     "confidence": "Moderate"
   },
@@ -58,14 +58,14 @@
         "Networks"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-26T13:07:04+00:00",
+      "lastObserved": "2026-12-26T21:46:51+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T13:07:04+00:00",
-          "detail": "Weather component: 646 active alerts; 176 severe or extreme."
+          "observed": "2026-12-26T21:46:51+00:00",
+          "detail": "Weather component: 628 active alerts; 177 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -120,14 +120,14 @@
         "Regional reports"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-26T13:07:04+00:00",
+      "lastObserved": "2026-12-26T21:46:51+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T13:07:04+00:00",
-          "detail": "Weather component: 646 active alerts; 176 severe or extreme."
+          "observed": "2026-12-26T21:46:51+00:00",
+          "detail": "Weather component: 628 active alerts; 177 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -137,48 +137,48 @@
       "score": 100,
       "delta": 0,
       "summary": "National weather pressure is calculated from active official alerts.",
-      "changed": "There are 646 active actual alerts, including 176 severe or extreme alerts.",
+      "changed": "There are 628 active actual alerts, including 177 severe or extreme alerts.",
       "matters": "Widespread or severe weather can affect travel, utilities, emergency response, and household safety.",
       "confidence": "Moderate-high — direct NWS feed; alert counts do not measure realized damage.",
       "sources": [
         "National Weather Service active alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-26T13:07:04+00:00",
+      "lastObserved": "2026-12-26T21:46:51+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T13:07:04+00:00",
-          "detail": "646 active actual alerts; 176 severe or extreme."
+          "observed": "2026-12-26T21:46:51+00:00",
+          "detail": "628 active actual alerts; 177 severe or extreme."
         }
       ],
       "level": "Severe"
     },
     {
       "name": "Earthquakes",
-      "score": 33,
-      "delta": 0,
+      "score": 15,
+      "delta": -18,
       "summary": "Seismic pressure reflects significant earthquakes reported during the past week.",
-      "changed": "USGS reports 1 significant earthquakes; the largest magnitude is 5.8.",
+      "changed": "USGS reports 0 significant earthquakes; the largest magnitude is 0.0.",
       "matters": "Significant earthquakes can create localized life-safety, infrastructure, and supply-chain consequences.",
       "confidence": "High — direct USGS event feed; the national score does not estimate local damage.",
       "sources": [
         "USGS significant earthquakes, past week"
       ],
       "status": "live",
-      "lastObserved": "2026-12-26T13:13:42.000Z",
+      "lastObserved": "2026-12-26T21:54:56.000Z",
       "sourceDetails": [
         {
           "id": "usgs-earthquakes",
           "name": "USGS significant earthquakes, past week",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-          "observed": "2026-12-26T13:13:42.000Z",
-          "detail": "1 significant events; maximum magnitude 5.8."
+          "observed": "2026-12-26T21:54:56.000Z",
+          "detail": "0 significant events; maximum magnitude 0.0."
         }
       ],
-      "level": "Monitor"
+      "level": "Normal"
     },
     {
       "name": "Cybersecurity",
@@ -257,7 +257,7 @@
     "Missing sources reduce confidence rather than being silently replaced.",
     "Some categories use public proxy indicators because no single authoritative measure exists."
   ],
-  "generatedAt": "2026-12-26T13:14:26.402Z",
+  "generatedAt": "2026-12-26T21:55:34.560Z",
   "sourceHealth": {
     "successful": 4,
     "failed": 2,
@@ -273,30 +273,41 @@
     ]
   },
   "intelligence": {
-    "generatedAt": "2026-12-26T13:14:26.402Z",
+    "generatedAt": "2026-12-26T21:55:34.560Z",
     "method": "Structured deterministic synthesis v1",
     "direction": "Broadly stable",
-    "title": "No single category is driving the dashboard",
-    "summary": "Broadly stable. Current score changes are too small to support a stronger assessment.",
-    "drivers": [],
+    "title": "Earthquakes is the leading measurable driver",
+    "summary": "Broadly stable. 1 evidence-backed driver account for the most meaningful movement in this refresh. The strongest measured change is earthquakes, which fell sharply.",
+    "drivers": [
+      {
+        "category": "Earthquakes",
+        "change": -18,
+        "score": 15,
+        "weightedImpact": 18,
+        "explanation": "Earthquakes fell sharply to 15/100. USGS reports 0 significant earthquakes; the largest magnitude is 0.0.",
+        "sourceName": "USGS significant earthquakes, past week",
+        "sourceUrl": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
+        "observed": "2026-12-26T21:54:56.000Z"
+      }
+    ],
     "audit": {
-      "driverCount": 0,
+      "driverCount": 1,
       "activeCategoryCount": 10,
       "failedSourceGroups": 2
     }
   },
   "analytics": {
-    "sevenDayChange": 0,
-    "thirtyDayChange": -1,
-    "volatility": 3.3,
+    "sevenDayChange": -3,
+    "thirtyDayChange": -4,
+    "volatility": 3.4,
     "biggestMover": {
       "name": "Space Weather",
       "change": 44
     },
     "biggestImprovement": {
       "name": "Earthquakes",
-      "change": -25
+      "change": -43
     },
-    "observationCount": 491
+    "observationCount": 492
   }
 }
