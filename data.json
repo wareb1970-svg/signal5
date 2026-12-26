@@ -1,5 +1,5 @@
 {
-  "updated": "December 26, 2026 at 12:59 AM EST",
+  "updated": "December 26, 2026 at 8:14 AM EST",
   "sourceGroups": 6,
   "overall": {
     "score": 85,
@@ -58,14 +58,14 @@
         "Networks"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-26T05:56:21+00:00",
+      "lastObserved": "2026-12-26T13:07:04+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T05:56:21+00:00",
-          "detail": "Weather component: 619 active alerts; 172 severe or extreme."
+          "observed": "2026-12-26T13:07:04+00:00",
+          "detail": "Weather component: 646 active alerts; 176 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -120,14 +120,14 @@
         "Regional reports"
       ],
       "status": "partial",
-      "lastObserved": "2026-12-26T05:56:21+00:00",
+      "lastObserved": "2026-12-26T13:07:04+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T05:56:21+00:00",
-          "detail": "Weather component: 619 active alerts; 172 severe or extreme."
+          "observed": "2026-12-26T13:07:04+00:00",
+          "detail": "Weather component: 646 active alerts; 176 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -137,21 +137,21 @@
       "score": 100,
       "delta": 0,
       "summary": "National weather pressure is calculated from active official alerts.",
-      "changed": "There are 619 active actual alerts, including 172 severe or extreme alerts.",
+      "changed": "There are 646 active actual alerts, including 176 severe or extreme alerts.",
       "matters": "Widespread or severe weather can affect travel, utilities, emergency response, and household safety.",
       "confidence": "Moderate-high — direct NWS feed; alert counts do not measure realized damage.",
       "sources": [
         "National Weather Service active alerts"
       ],
       "status": "live",
-      "lastObserved": "2026-12-26T05:56:21+00:00",
+      "lastObserved": "2026-12-26T13:07:04+00:00",
       "sourceDetails": [
         {
           "id": "nws-alerts",
           "name": "National Weather Service active alerts",
           "url": "https://api.weather.gov/alerts/active",
-          "observed": "2026-12-26T05:56:21+00:00",
-          "detail": "619 active actual alerts; 172 severe or extreme."
+          "observed": "2026-12-26T13:07:04+00:00",
+          "detail": "646 active actual alerts; 176 severe or extreme."
         }
       ],
       "level": "Severe"
@@ -168,13 +168,13 @@
         "USGS significant earthquakes, past week"
       ],
       "status": "live",
-      "lastObserved": "2026-12-26T05:59:28.000Z",
+      "lastObserved": "2026-12-26T13:13:42.000Z",
       "sourceDetails": [
         {
           "id": "usgs-earthquakes",
           "name": "USGS significant earthquakes, past week",
           "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.geojson",
-          "observed": "2026-12-26T05:59:28.000Z",
+          "observed": "2026-12-26T13:13:42.000Z",
           "detail": "1 significant events; maximum magnitude 5.8."
         }
       ],
@@ -183,7 +183,7 @@
     {
       "name": "Cybersecurity",
       "score": 80,
-      "delta": -20,
+      "delta": 0,
       "summary": "Cyber pressure reflects new vulnerabilities confirmed as exploited in the wild.",
       "changed": "CISA added 6 known exploited vulnerabilities in seven days and 62 in 30 days.",
       "matters": "Newly exploited vulnerabilities increase patching urgency for affected organizations, but do not mean every user is exposed.",
@@ -257,7 +257,7 @@
     "Missing sources reduce confidence rather than being silently replaced.",
     "Some categories use public proxy indicators because no single authoritative measure exists."
   ],
-  "generatedAt": "2026-12-26T05:59:32.224Z",
+  "generatedAt": "2026-12-26T13:14:26.402Z",
   "sourceHealth": {
     "successful": 4,
     "failed": 2,
@@ -273,41 +273,30 @@
     ]
   },
   "intelligence": {
-    "generatedAt": "2026-12-26T05:59:32.224Z",
+    "generatedAt": "2026-12-26T13:14:26.402Z",
     "method": "Structured deterministic synthesis v1",
     "direction": "Broadly stable",
-    "title": "Cybersecurity is the leading measurable driver",
-    "summary": "Broadly stable. 1 evidence-backed driver account for the most meaningful movement in this refresh. The strongest measured change is cybersecurity, which fell sharply.",
-    "drivers": [
-      {
-        "category": "Cybersecurity",
-        "change": -20,
-        "score": 80,
-        "weightedImpact": 20,
-        "explanation": "Cybersecurity fell sharply to 80/100. CISA added 6 known exploited vulnerabilities in seven days and 62 in 30 days.",
-        "sourceName": "CISA Known Exploited Vulnerabilities Catalog",
-        "sourceUrl": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
-        "observed": "2026-12-23T17:48:01.4745Z"
-      }
-    ],
+    "title": "No single category is driving the dashboard",
+    "summary": "Broadly stable. Current score changes are too small to support a stronger assessment.",
+    "drivers": [],
     "audit": {
-      "driverCount": 1,
+      "driverCount": 0,
       "activeCategoryCount": 10,
       "failedSourceGroups": 2
     }
   },
   "analytics": {
-    "sevenDayChange": -1,
-    "thirtyDayChange": -6,
+    "sevenDayChange": 0,
+    "thirtyDayChange": -1,
     "volatility": 3.3,
     "biggestMover": {
       "name": "Space Weather",
-      "change": 31
+      "change": 44
     },
     "biggestImprovement": {
       "name": "Earthquakes",
       "change": -25
     },
-    "observationCount": 490
+    "observationCount": 491
   }
 }
